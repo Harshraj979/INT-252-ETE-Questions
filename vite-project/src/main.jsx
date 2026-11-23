@@ -31,6 +31,9 @@ import Q28 from './Q28b.jsx'
 import Q29 from './Q29b.jsx'
 import LoginForm from './Q30.jsx'
 import Q32 from './Q32d.jsx'
+import UserUpdate from './userUpdate.jsx'
+import SelectDoctor from './selectDoctor.jsx'
+import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -39,7 +42,7 @@ createRoot(document.getElementById('root')).render(
        <App1/>
      </AuthProvider>
       */}
-      <Q32/>
+      <App/>
   </StrictMode>
   // <BrowserRouter>
   //   <Q7/>
